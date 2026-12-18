@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "managedBy": "ForkBay",
+  "installedAt": "2026-12-18T13:52:40.958Z",
+  "app": {
+    "title": "Shad UI",
+    "tagline": "A polish guy who is a good boy nsjjdjd",
+    "slug": "shad-ui",
+    "repository": "github.com/sujitdpa4/ui",
+    "framework": "Vite",
+    "rootDirectory": null
+  },
+  "publisher": {
+    "name": "sujitdpa4",
+    "handle": "sujitdpa4"
+  },
+  "listing": {
+    "version": "1.0.0",
+    "commitSha": "b19754fa65a9b47d361d1c4c3d4167505fdaf41c",
+    "priceType": "one_time",
+    "priceMinor": 9900,
+    "licenseType": "commercial",
+    "maxInstallations": 1,
+    "reseller": {
+      "commissionPct": 20
+    }
+  },
+  "deployment": {
+    "provider": "vercel",
+    "framework": "vite",
+    "installCommand": "pnpm install",
+    "buildCommand": "turbo run build",
+    "outputDirectory": "dist",
+    "nodeVersion": "20"
+  },
+  "environment": [],
+  "inspection": {
+    "status": "warn",
+    "inspectedAt": "2026-12-18T13:52:25.234Z",
+    "failed": [],
+    "warnings": [
+      "repo.size",
+      "env.vars"
+    ]
+  }
+}
